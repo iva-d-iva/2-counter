@@ -1,0 +1,106 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .counter-container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            backdrop-filter: blur(10px);
+            max-width: 400px;
+            width: 100%;
+            max-height: 400px;
+            height: 100%;
+        }
+
+        h1 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .result {
+            font-size: 48px;
+            font-weight: bold;
+            padding: 20px 40px;
+            margin: 20px 0;
+            border-radius: 10px;
+            min-width: 150px;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .controls {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        button {
+            width: 60px;
+            height: 60px;
+            border-radius: 5px;
+            border: none;
+            font-size: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: linear-gradient(145deg, #667eea, #764ba2);
+            color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        button:hover:not(:disabled) {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        button:active:not(:disabled) {
+            transform: scale(0.95);
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .message {
+            min-height: 30px;
+            margin-top: 20px;
+            font-size: 18px;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        /* Цвета для результата */
+        .positive {
+            background-color: yellow;
+            color: #333;
+        }
+
+        .negative {
+            background-color: #4CAF50; /* зелёный */
+            color: white;
+        }
+
+        .zero {
+            background-color: #f44336; /* красный */
+            color: white;
+        }
